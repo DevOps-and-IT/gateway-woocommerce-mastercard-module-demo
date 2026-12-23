@@ -1,0 +1,9 @@
+{
+	"3.0.5": {
+		"title": "Important update notes",
+		"items": [
+			"Critical security and stability improvements — please update as soon as possible.",
+			"Return url feature added."
+		]
+	}
+}
